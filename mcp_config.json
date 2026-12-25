@@ -1,0 +1,14 @@
+
+{
+  "mcpServers": {
+    "xiaozhi-music": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "music_mcp"],
+      "env": {
+        "MUSIC_SOURCES": "kuwo,netease,migu,kugou",
+        "LOG_LEVEL": "INFO"
+      }
+    }
+  }
+}
